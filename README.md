@@ -6,7 +6,7 @@
 
 **Roll No.:** 26011cseai0042 | **Author:** YOSHITH
 
-[![CI](https://github.com/YOSHITH-0312/c-project-26011cseai0042/actions/workflows/ci.yml/badge.svg)](https://github.com/YOSHITH-0312/c-project-26011cseai0042/actions/workflows/ci.yml)
+[![CI](https://github.com/YOSHITH-0312/C_Programming_Language_26011cseai0042_PROJECT/actions/workflows/ci.yml/badge.svg)](https://github.com/YOSHITH-0312/C_Programming_Language_26011cseai0042_PROJECT/actions/workflows/ci.yml)
 [![C Standard](https://img.shields.io/badge/C-C11-00599C?style=flat-square&logo=c&logoColor=white)](https://en.cppreference.com/w/c/11)
 [![Warnings](https://img.shields.io/badge/Warnings-0%20(-Werror)-22c55e?style=flat-square)](#build--run)
 [![Unit Tests](https://img.shields.io/badge/Tests-474%20Passed-10b981?style=flat-square)](#testing)
@@ -91,8 +91,8 @@ typedef struct {
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOSHITH-0312/c-project-26011cseai0042.git
-cd c-project-26011cseai0042
+git clone https://github.com/YOSHITH-0312/C_Programming_Language_26011cseai0042_PROJECT.git
+cd C_Programming_Language_26011cseai0042_PROJECT
 ```
 
 ### Option 1: Direct GCC / Clang (single command, no `make` required)
