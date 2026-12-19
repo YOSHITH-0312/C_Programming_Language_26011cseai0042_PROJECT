@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="VeloTransit - Coach Seat Reservation System in C11">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#111a33"/>
+      <stop offset="100%" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="220" rx="16" fill="url(#bg)"/>
+  <rect width="960" height="220" rx="16" fill="url(#grid)"/>
+  <rect x="0" y="0" width="960" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Subtle coach icon motif on the right -->
+  <g transform="translate(715, 42)" opacity="0.9">
+    <rect x="0" y="0" width="192" height="136" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+    <text x="96" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b" text-anchor="middle" letter-spacing="1.5">COACH A1 · 2×2</text>
+    <line x1="16" y1="30" x2="176" y2="30" stroke="#1e293b" stroke-width="1"/>
+    <!-- Mini live seat grid -->
+    <rect x="20" y="42" width="28" height="18" rx="4" fill="#ef4444" opacity="0.88"/>
+    <rect x="54" y="42" width="28" height="18" rx="4" fill="#ef4444" opacity="0.88"/>
+    <rect x="110" y="42" width="28" height="18" rx="4" fill="#10b981" opacity="0.85"/>
+    <rect x="144" y="42" width="28" height="18" rx="4" fill="#ef4444" opacity="0.88"/>
+
+    <rect x="20" y="66" width="28" height="18" rx="4" fill="#ef4444" opacity="0.88"/>
+    <rect x="54" y="66" width="28" height="18" rx="4" fill="#10b981" opacity="0.85"/>
+    <rect x="110" y="66" width="28" height="18" rx="4" fill="#10b981" opacity="0.85"/>
+    <rect x="144" y="66" width="28" height="18" rx="4" fill="#ef4444" opacity="0.88"/>
+
+    <rect x="20" y="90" width="28" height="18" rx="4" fill="#10b981" opacity="0.85"/>
+    <rect x="54" y="90" width="28" height="18" rx="4" fill="#10b981" opacity="0.85"/>
+    <rect x="110" y="90" width="28" height="18" rx="4" fill="#ef4444" opacity="0.88"/>
+    <rect x="144" y="90" width="28" height="18" rx="4" fill="#ef4444" opacity="0.88"/>
+
+    <line x1="96" y1="42" x2="96" y2="108" stroke="#334155" stroke-width="1" stroke-dasharray="3 3"/>
+    <rect x="20" y="118" width="152" height="6" rx="3" fill="#1e293b"/>
+    <rect x="20" y="118" width="54" height="6" rx="3" fill="url(#accent)"/>
+  </g>
+
+  <!-- Title & subtitle -->
+  <text x="54" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+    Velo<tspan fill="url(#accent)">Transit</tspan>
+  </text>
+  <text x="56" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#cbd5e1">
+    Bus &amp; Train Coach Seat Reservation &amp; Cancellation System
+  </text>
+
+  <!-- Crisp pills -->
+  <g transform="translate(56, 146)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="84" height="28" rx="14" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="42" y="18" fill="#7dd3fc" text-anchor="middle">PURE C11</text>
+
+    <rect x="96" y="0" width="128" height="28" rx="14" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="160" y="18" fill="#6ee7b7" text-anchor="middle">474/474 TESTS</text>
+
+    <rect x="236" y="0" width="128" height="28" rx="14" fill="#a78bfa" fill-opacity="0.16" stroke="#c4b5fd" stroke-opacity="0.5"/>
+    <text x="300" y="18" fill="#ddd6fe" text-anchor="middle">0 WARNINGS</text>
+
+    <rect x="376" y="0" width="120" height="28" rx="14" fill="#f59e0b" fill-opacity="0.16" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <text x="436" y="18" fill="#fde68a" text-anchor="middle">CSV STORAGE</text>
+  </g>
+</svg>

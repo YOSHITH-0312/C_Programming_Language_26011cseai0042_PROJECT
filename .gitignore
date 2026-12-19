@@ -1,0 +1,26 @@
+# Compiled binaries & build artifacts
+velotransit
+velotransit.exe
+test_reservation
+test_reservation.exe
+*.o
+*.obj
+*.out
+*.exe
+*.dSYM/
+*.gcno
+*.gcda
+*.gcov
+
+# Runtime generated data files
+bookings.csv
+*.csv.tmp
+test_tmp_bookings.csv
+test_bad_bookings.csv
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

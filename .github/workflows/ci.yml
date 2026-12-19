@@ -1,0 +1,44 @@
+name: C Build & Test CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build-and-test:
+    name: ${{ matrix.os }} (${{ matrix.cc }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        include:
+          - os: ubuntu-latest
+            cc: gcc
+          - os: ubuntu-latest
+            cc: clang
+          - os: windows-latest
+            cc: gcc
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build application (strict C11 flags)
+        shell: bash
+        run: |
+          ${{ matrix.cc }} -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror -Wshadow -Wconversion \
+            -Iinclude src/main.c src/reservation.c src/storage.c src/ui.c -o velotransit
+
+      - name: Build and run unit tests
+        shell: bash
+        run: |
+          ${{ matrix.cc }} -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror -Wshadow -Wconversion \
+            -Iinclude tests/test_reservation.c src/reservation.c src/storage.c -lm -o test_reservation
+          ./test_reservation
+
+      - name: Smoke test CLI flags and scripted session
+        shell: bash
+        run: |
+          ./velotransit --help
+          printf "5\n1\n3\nTest Passenger\n27\n4\ntest\n7\n0\n" | ./velotransit --demo --no-color --ascii

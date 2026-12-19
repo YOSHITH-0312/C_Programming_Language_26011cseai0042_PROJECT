@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" width="820" height="560" role="img" aria-label="VeloTransit Live 2x2 Seat Map Terminal Preview">
+  <defs>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12.5px; font-weight: 600; fill: #94a3b8; }
+      .c-cyan { fill: #22d3ee; }
+      .c-bcyan { fill: #67e8f9; }
+      .c-white { fill: #f1f5f9; }
+      .c-gray { fill: #64748b; }
+      .c-green { fill: #34d399; }
+      .c-red { fill: #f87171; font-weight: 700; }
+      .c-blue { fill: #60a5fa; }
+      .c-yellow { fill: #fbbf24; }
+    </style>
+  </defs>
+
+  <!-- Terminal Window Frame -->
+  <rect width="820" height="560" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="820" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="820" height="12" fill="#161b22"/>
+  <line x1="0" y1="38" x2="820" y2="38" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Traffic light dots -->
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="410" y="23" class="title" text-anchor="middle">velotransit --demo  —  Coach A1 Live Seat Map</text>
+
+  <!-- Prompt line -->
+  <text x="24" y="64" class="mono"><tspan class="c-green">$</tspan><tspan class="c-white"> ./velotransit --demo</tspan></text>
+
+  <!-- Rendered Seat Map (exact column alignment from src/ui.c) -->
+  <g class="mono" xml:space="preserve">
+    <text x="24" y="92" class="c-bcyan">╔══════════════════════════════════════════════════════════════╗</text>
+    <text x="24" y="112"><tspan class="c-bcyan">║</tspan><tspan class="c-white" font-weight="700">        VELOTRANSIT  |  COACH SEAT RESERVATION SYSTEM         </tspan><tspan class="c-bcyan">║</tspan></text>
+    <text x="24" y="132"><tspan class="c-bcyan">║</tspan><tspan class="c-cyan">         Coach A1  -  AC Chair Car (2x2)  -  40 Seats         </tspan><tspan class="c-bcyan">║</tspan></text>
+    <text x="24" y="152"><tspan class="c-bcyan">║</tspan><tspan class="c-yellow">         [ DEMO MODE: 14 sample bookings preloaded ]          </tspan><tspan class="c-bcyan">║</tspan></text>
+    <text x="24" y="172" class="c-bcyan">╚══════════════════════════════════════════════════════════════╝</text>
+
+    <text x="24" y="206" class="c-bcyan">╭──────────────────────────────────────────────────────────────╮</text>
+    <text x="24" y="226"><tspan class="c-bcyan">│</tspan><tspan class="c-white" font-weight="700">           COACH A1  -  LIVE SEAT MAP  (2x2 LAYOUT)           </tspan><tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="246" class="c-bcyan">├──────────────────────────────────────────────────────────────┤</text>
+    <text x="24" y="266"><tspan class="c-bcyan">│</tspan><tspan class="c-gray">     FRONT  /  [ DRIVER ]                      [ ENTRY ]      </tspan><tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="286"><tspan class="c-bcyan">│</tspan><tspan class="c-gray">            Win   Aisle     AISLE     Aisle  Win              </tspan><tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="306" class="c-bcyan">├──────────────────────────────────────────────────────────────┤</text>
+
+    <text x="24" y="326"><tspan class="c-bcyan">│</tspan>    <tspan class="c-white" font-weight="700">R01</tspan>  <tspan class="c-blue">W</tspan>  <tspan class="c-red">[XX]</tspan>  <tspan class="c-red">[XX]</tspan>    <tspan class="c-gray">│  │</tspan>    <tspan class="c-green">[03]</tspan>  <tspan class="c-red">[XX]</tspan>  <tspan class="c-blue">W</tspan>    <tspan class="c-yellow">███</tspan><tspan class="c-gray">░</tspan> <tspan class="c-white">3/4</tspan>   <tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="346"><tspan class="c-bcyan">│</tspan>    <tspan class="c-white" font-weight="700">R02</tspan>  <tspan class="c-blue">W</tspan>  <tspan class="c-red">[XX]</tspan>  <tspan class="c-green">[06]</tspan>    <tspan class="c-gray">│  │</tspan>    <tspan class="c-green">[07]</tspan>  <tspan class="c-red">[XX]</tspan>  <tspan class="c-blue">W</tspan>    <tspan class="c-yellow">██</tspan><tspan class="c-gray">░░</tspan> <tspan class="c-white">2/4</tspan>   <tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="366"><tspan class="c-bcyan">│</tspan>    <tspan class="c-white" font-weight="700">R03</tspan>  <tspan class="c-blue">W</tspan>  <tspan class="c-green">[09]</tspan>  <tspan class="c-green">[10]</tspan>    <tspan class="c-gray">│  │</tspan>    <tspan class="c-red">[XX]</tspan>  <tspan class="c-red">[XX]</tspan>  <tspan class="c-blue">W</tspan>    <tspan class="c-yellow">██</tspan><tspan class="c-gray">░░</tspan> <tspan class="c-white">2/4</tspan>   <tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="386"><tspan class="c-bcyan">│</tspan>    <tspan class="c-white" font-weight="700">R04</tspan>  <tspan class="c-blue">W</tspan>  <tspan class="c-green">[13]</tspan>  <tspan class="c-red">[XX]</tspan>    <tspan class="c-gray">│  │</tspan>    <tspan class="c-green">[15]</tspan>  <tspan class="c-green">[16]</tspan>  <tspan class="c-blue">W</tspan>    <tspan class="c-yellow">█</tspan><tspan class="c-gray">░░░</tspan> <tspan class="c-white">1/4</tspan>   <tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="406"><tspan class="c-bcyan">│</tspan>    <tspan class="c-white" font-weight="700">R05</tspan>  <tspan class="c-blue">W</tspan>  <tspan class="c-red">[XX]</tspan>  <tspan class="c-green">[18]</tspan>    <tspan class="c-gray">│  │</tspan>    <tspan class="c-green">[19]</tspan>  <tspan class="c-red">[XX]</tspan>  <tspan class="c-blue">W</tspan>    <tspan class="c-yellow">██</tspan><tspan class="c-gray">░░</tspan> <tspan class="c-white">2/4</tspan>   <tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="426"><tspan class="c-bcyan">│</tspan>    <tspan class="c-white" font-weight="700">R06</tspan>  <tspan class="c-blue">W</tspan>  <tspan class="c-green">[21]</tspan>  <tspan class="c-green">[22]</tspan>    <tspan class="c-gray">│  │</tspan>    <tspan class="c-red">[XX]</tspan>  <tspan class="c-green">[24]</tspan>  <tspan class="c-blue">W</tspan>    <tspan class="c-yellow">█</tspan><tspan class="c-gray">░░░</tspan> <tspan class="c-white">1/4</tspan>   <tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="446"><tspan class="c-bcyan">│</tspan>    <tspan class="c-white" font-weight="700">R07</tspan>  <tspan class="c-blue">W</tspan>  <tspan class="c-red">[XX]</tspan>  <tspan class="c-green">[26]</tspan>    <tspan class="c-gray">│  │</tspan>    <tspan class="c-green">[27]</tspan>  <tspan class="c-green">[28]</tspan>  <tspan class="c-blue">W</tspan>    <tspan class="c-yellow">█</tspan><tspan class="c-gray">░░░</tspan> <tspan class="c-white">1/4</tspan>   <tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="466"><tspan class="c-bcyan">│</tspan>    <tspan class="c-white" font-weight="700">R08</tspan>  <tspan class="c-blue">W</tspan>  <tspan class="c-green">[29]</tspan>  <tspan class="c-red">[XX]</tspan>    <tspan class="c-gray">│  │</tspan>    <tspan class="c-green">[31]</tspan>  <tspan class="c-green">[32]</tspan>  <tspan class="c-blue">W</tspan>    <tspan class="c-yellow">█</tspan><tspan class="c-gray">░░░</tspan> <tspan class="c-white">1/4</tspan>   <tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="486"><tspan class="c-bcyan">│</tspan>    <tspan class="c-white" font-weight="700">R09</tspan>  <tspan class="c-blue">W</tspan>  <tspan class="c-green">[33]</tspan>  <tspan class="c-green">[34]</tspan>    <tspan class="c-gray">│  │</tspan>    <tspan class="c-green">[35]</tspan>  <tspan class="c-red">[XX]</tspan>  <tspan class="c-blue">W</tspan>    <tspan class="c-yellow">█</tspan><tspan class="c-gray">░░░</tspan> <tspan class="c-white">1/4</tspan>   <tspan class="c-bcyan">│</tspan></text>
+    <text x="24" y="506"><tspan class="c-bcyan">│</tspan>    <tspan class="c-white" font-weight="700">R10</tspan>  <tspan class="c-blue">W</tspan>  <tspan class="c-green">[37]</tspan>  <tspan class="c-green">[38]</tspan>    <tspan class="c-gray">│  │</tspan>    <tspan class="c-green">[39]</tspan>  <tspan class="c-green">[40]</tspan>  <tspan class="c-blue">W</tspan>    <tspan class="c-gray">░░░░</tspan> <tspan class="c-white">0/4</tspan>   <tspan class="c-bcyan">│</tspan></text>
+
+    <text x="24" y="526" class="c-bcyan">├──────────────────────────────────────────────────────────────┤</text>
+    <text x="24" y="544"><tspan class="c-bcyan">│</tspan><tspan class="c-white">    Occupancy  </tspan><tspan class="c-green">██████████</tspan><tspan class="c-gray">░░░░░░░░░░░░░░░░░░</tspan><tspan class="c-green">   35.0%</tspan><tspan class="c-white">  (14/40)  </tspan><tspan class="c-bcyan">│</tspan></text>
+  </g>
+</svg>
