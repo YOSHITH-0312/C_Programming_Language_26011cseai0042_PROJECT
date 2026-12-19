@@ -8,7 +8,7 @@
 
 [![CI](https://github.com/YOSHITH-0312/C_Programming_Language_26011cseai0042_PROJECT/actions/workflows/ci.yml/badge.svg)](https://github.com/YOSHITH-0312/C_Programming_Language_26011cseai0042_PROJECT/actions/workflows/ci.yml)
 [![C Standard](https://img.shields.io/badge/C-C11-00599C?style=flat-square&logo=c&logoColor=white)](https://en.cppreference.com/w/c/11)
-[![Warnings](https://img.shields.io/badge/Warnings-0%20(-Werror)-22c55e?style=flat-square)](#build--run)
+[![Warnings](https://img.shields.io/badge/Warnings-0%20with%20--Werror-22c55e?style=flat-square)](#build--run)
 [![Unit Tests](https://img.shields.io/badge/Tests-474%20Passed-10b981?style=flat-square)](#testing)
 [![License](https://img.shields.io/badge/License-MIT-38bdf8?style=flat-square)](LICENSE)
 
