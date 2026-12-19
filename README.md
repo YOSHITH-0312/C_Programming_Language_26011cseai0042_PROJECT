@@ -2,18 +2,28 @@
 
 <img src="assets/banner.svg" alt="VeloTransit Banner" width="100%"/>
 
-<br/>
+*An elegant, zero-warning **Bus / Train Seat Reservation & Cancellation System** written in pure modular C11.*
 
-[![C Standard](https://img.shields.io/badge/C-C11-00599C?style=for-the-badge&logo=c&logoColor=white)](https://en.cppreference.com/w/c/11)
-[![Warnings](https://img.shields.io/badge/Warnings-0%20(-Werror)-22c55e?style=for-the-badge)](#build--run)
-[![Unit Tests](https://img.shields.io/badge/Tests-474%20Passed-10b981?style=for-the-badge)](#testing)
-[![License](https://img.shields.io/badge/License-MIT-38bdf8?style=for-the-badge)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-6366f1?style=for-the-badge)](#build--run)
+**Roll No.:** 26011cseai0042 | **Author:** YOSHITH
 
-*An elegant, rock-solid, zero-warning **Bus / Train Seat Reservation & Cancellation System** written in pure modular C11.*
+[![CI](https://github.com/YOSHITH-0312/c-project-26011cseai0042/actions/workflows/ci.yml/badge.svg)](https://github.com/YOSHITH-0312/c-project-26011cseai0042/actions/workflows/ci.yml)
+[![C Standard](https://img.shields.io/badge/C-C11-00599C?style=flat-square&logo=c&logoColor=white)](https://en.cppreference.com/w/c/11)
+[![Warnings](https://img.shields.io/badge/Warnings-0%20(-Werror)-22c55e?style=flat-square)](#build--run)
+[![Unit Tests](https://img.shields.io/badge/Tests-474%20Passed-10b981?style=flat-square)](#testing)
+[![License](https://img.shields.io/badge/License-MIT-38bdf8?style=flat-square)](LICENSE)
 
-[Live Preview](#-live-preview) • [Features](#-features) • [Build & Run](#-build--run) • [Sample I/O](#-sample-input--output) • [Architecture](docs/ARCHITECTURE.md)
+</div>
 
+```bash
+gcc -std=c11 -Iinclude src/*.c -o velotransit && ./velotransit --demo
+```
+
+<p align="center">
+  <img src="assets/seat-map-preview.svg" alt="VeloTransit Live Seat Map Preview" width="88%"/>
+</p>
+
+<div align="center">
+  <sub><a href="#-what-this-project-does">Overview</a> • <a href="#-features">Features</a> • <a href="#-build--run">Build &amp; Run</a> • <a href="#-sample-input--output">Sample I/O</a> • <a href="#-testing">Testing</a> • <a href="docs/ARCHITECTURE.md">Architecture</a></sub>
 </div>
 
 ---
@@ -37,18 +47,10 @@
 
 ---
 
-## ✨ Live Preview
-
-### Live 2×2 Visual Coach Seat Map (`./velotransit --demo`)
+## ✨ Boarding Pass & Search Preview
 
 <p align="center">
-  <img src="assets/seat-map-preview.svg" alt="VeloTransit Live Seat Map Preview" width="92%"/>
-</p>
-
-### Boarding Pass E-Ticket & Case-Insensitive Passenger Lookup
-
-<p align="center">
-  <img src="assets/workflow-preview.svg" alt="VeloTransit Boarding Pass and Search Preview" width="92%"/>
+  <img src="assets/workflow-preview.svg" alt="VeloTransit Boarding Pass and Search Preview" width="90%"/>
 </p>
 
 ---
@@ -86,11 +88,26 @@ typedef struct {
 
 ## 🛠️ Build & Run
 
+Clone the repository:
+
+```bash
+git clone https://github.com/YOSHITH-0312/c-project-26011cseai0042.git
+cd c-project-26011cseai0042
+```
+
 ### Option 1: Direct GCC / Clang (single command, no `make` required)
+
+Quick start:
+
+```bash
+gcc -std=c11 -Iinclude src/*.c -o velotransit && ./velotransit --demo
+```
+
+Strict zero-warning build:
 
 ```bash
 gcc -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror -Wshadow -Wconversion \
-    -Iinclude src/main.c src/reservation.c src/storage.c src/ui.c -o velotransit
+    -Iinclude src/*.c -o velotransit
 ```
 
 Run it:
