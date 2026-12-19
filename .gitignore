@@ -24,3 +24,6 @@ test_bad_bookings.csv
 *.swp
 .DS_Store
 Thumbs.db
+
+# Local generated reports
+PROJECT_REPORT.txt
